@@ -12,5 +12,5 @@ import ReservasView from './views/ReservasView.vue'
   <main class="wrap">
     <ReservasView />
   </main>
-  <footer class="wrap site-footer">Proyecto Vue 3 + Vite · datos desde JSON asíncrono</footer>
+  <footer class="wrap site-footer"> Desarrollado por Andrés Julian Tarazona y Eva Sandrith Vergara </footer>
 </template>
